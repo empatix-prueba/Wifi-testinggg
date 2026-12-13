@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Wi-Fi Outer Arc -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00E676"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M 30,42 A 30,30 0 0,1 78,42" />
+
+    <!-- Wi-Fi Middle Arc -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00B0FF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M 38,50 A 20,20 0 0,1 70,50" />
+
+    <!-- Wi-Fi Inner Arc -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#7C4DFF"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M 46,58 A 10,10 0 0,1 62,58" />
+
+    <!-- Speed Gauge Needle -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00E676"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M 54,66 L 70,42" />
+
+    <!-- Central Point -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M 54,66 m -4.5,0 a 4.5,4.5 0 1,0 9,0 a 4.5,4.5 0 1,0 -9,0" />
+
+    <!-- Speed Lightning Bolt Accent -->
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M 52,24 L 46,34 L 52,34 L 50,42 L 58,31 L 52,31 Z" />
+</vector>
